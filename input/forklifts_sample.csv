@@ -1,0 +1,3 @@
+vehicle_id,start_location_id,end_location_id,capacity
+0,DEPOT,DEPOT,6
+1,DEPOT,DEPOT,4
